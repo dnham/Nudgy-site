@@ -22,21 +22,18 @@ There are no build, lint, or test commands — changes are made directly to `ind
 
 ## Architecture
 
-- **Single file:** All markup, styles, and scripts live in `index.html`
-- **No frameworks:** Pure HTML5, vanilla CSS, vanilla JavaScript
-- **Dark theme:** Black background (#0a0a0a) with amber-to-red gradient accents (#f59e0b → #ef4444)
-- **Responsive:** Mobile-first layout using Flexbox/Grid with a breakpoint at 500px
-- **Animations:** CSS keyframe animations with staggered delays for notification demos
+- **Single file:** All markup and styles live in `index.html`; images are in `img/`
+- **No frameworks:** Pure HTML5 and vanilla CSS, no JavaScript
+- **Dark theme:** Deep indigo background (#140d26) with amber (#f59e0b) and violet (#8b7cf0) accents, matching the App Store screenshots
+- **Responsive:** Grid layout with a breakpoint at 760px
 
 ## Key Sections in index.html
 
-1. **Hero** — "Coming Soon" badge, headline with gradient text, subtitle
-2. **Notification demos** — Animated example notifications showing the app's roasting messages
-3. **Email signup form** — Captures email; currently only logs to console (no backend)
-4. **Features grid** — Three feature cards (Custom Timers, Mean Notifications, No Blocking)
-5. **Footer**
+1. **Hero**: headline, App Store button (`https://apps.apple.com/app/id6759178031`), lock-screen screenshot
+2. **Example nudges**: four real messages
+3. **Dashboard**: screenshot and what the projections show
+4. **Why not a blocker**: three feature cards
+5. **FAQ**: price, supported apps, privacy
+6. **Final download button and footer**
 
-## Current Limitations
-
-- Form submission logs email to console only — needs backend integration for actual email capture
-- No version control initialized yet
+The `<head>` carries the Smart App Banner tag, Open Graph and Twitter tags (`img/og.png`) and JSON-LD. Keep the price and free-tier details in the FAQ in step with `support.html` and the app.
